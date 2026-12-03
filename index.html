@@ -55,9 +55,10 @@ description: "Civil engineer moving into computational mechanics: finite element
     </div>
     <div class="cards">
       {% for p in site.data.projects %}{% if p.featured %}
-      <article class="card">
+      <article class="card topic-{{ p.topic }}">
         <div class="card-body">
           <div class="card-meta">
+            <span class="tag topic">{% if p.topic == "fem" %}Finite elements{% elsif p.topic == "uq" %}Uncertainty{% elsif p.topic == "dynamics" %}Dynamics &amp; waves{% else %}Structures{% endif %}</span>
             {% if p.flagship %}<span class="tag flag">Flagship</span>{% endif %}
             <span class="status {% if p.status == 'Complete' %}done{% elsif p.status == 'Planned' %}planned{% else %}wip{% endif %}">{{ p.status }}</span>
           </div>

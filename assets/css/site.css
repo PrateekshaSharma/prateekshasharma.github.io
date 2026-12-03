@@ -233,3 +233,20 @@ p { margin: 0 0 1em; }
   .post-sum { grid-column: 1; }
   .project { padding: 22px; }
 }
+
+/* Topic colour stripes */
+.topic-fem { --topic: #1f8a9c; --topic-bg: #e2f3f5; }
+.topic-uq { --topic: #6b4fa0; --topic-bg: #efe9f8; }
+.topic-dynamics { --topic: #c0623a; --topic-bg: #fbece4; }
+.topic-structures { --topic: #2f6db5; --topic-bg: #e5eef9; }
+@media (prefers-color-scheme: dark) {
+  .topic-fem { --topic: #5cc3d3; --topic-bg: #16343a; }
+  .topic-uq { --topic: #a98ce0; --topic-bg: #2a2140; }
+  .topic-dynamics { --topic: #e8936d; --topic-bg: #3a241b; }
+  .topic-structures { --topic: #7aa8e6; --topic-bg: #1b2a40; }
+}
+.card[class*="topic-"] { border-top: 4px solid var(--topic); }
+.project[class*="topic-"] { border-left: 5px solid var(--topic); }
+.project.flagship[class*="topic-"] { border-left-color: var(--topic); }
+.tag.topic { color: var(--topic); background: var(--topic-bg); }
+[class*="topic-"] .tool { border-color: color-mix(in srgb, var(--topic) 25%, var(--line)); }

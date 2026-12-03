@@ -2,10 +2,12 @@
 # status: use "Complete", "In progress" or "Planned"
 # featured: true  -> also shown on the home page (keep it to 3)
 # repo: paste the GitHub link once the repository is PUBLIC (leave blank while private)
+# topic: fem, uq, dynamics or structures (sets the colour stripe)
 # image: optional figure, put the file in /images/ and write its path here
 
 - title: "Stress concentration around a hole: 2D FEM from scratch"
   short: "Plate with a hole"
+  topic: "fem"
   flagship: true
   featured: true
   status: "Complete"
@@ -18,6 +20,7 @@
 
 - title: "Uncertainty propagation in beam deflection (Monte Carlo)"
   short: "Monte Carlo UQ"
+  topic: "uq"
   featured: true
   status: "Complete"
   question: "How does uncertainty in the applied load and the elastic modulus spread into uncertainty in a beam's deflection?"
@@ -29,6 +32,7 @@
 
 - title: "1D finite elements for bars and beams"
   short: "1D FEM"
+  topic: "fem"
   featured: true
   status: "Complete"
   question: "How quickly does the finite element error shrink as the mesh is refined, and does it match theory?"
@@ -40,6 +44,7 @@
 
 - title: "2D truss solver (direct stiffness method)"
   short: "Truss solver"
+  topic: "structures"
   featured: false
   status: "Complete"
   question: "Can a general truss solver reproduce textbook results for member forces and joint displacements?"
@@ -51,6 +56,7 @@
 
 - title: "The 1D wave equation: stability and accuracy"
   short: "Wave equation"
+  topic: "dynamics"
   featured: false
   status: "Complete"
   question: "When does an explicit time-stepping scheme for the wave equation stay stable, and how accurate is it?"

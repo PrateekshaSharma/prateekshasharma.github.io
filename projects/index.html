@@ -15,10 +15,11 @@ description: "Finite element, uncertainty quantification and numerical methods p
 <section class="section tight">
   <div class="wrap project-list">
     {% for p in site.data.projects %}
-    <article class="project{% if p.flagship %} flagship{% endif %}">
+    <article class="project topic-{{ p.topic }}{% if p.flagship %} flagship{% endif %}">
       <div class="project-main">
         <div class="card-meta">
-          {% if p.flagship %}<span class="tag flag">Flagship</span>{% endif %}
+          <span class="tag topic">{% if p.topic == "fem" %}Finite elements{% elsif p.topic == "uq" %}Uncertainty{% elsif p.topic == "dynamics" %}Dynamics &amp; waves{% else %}Structures{% endif %}</span>
+            {% if p.flagship %}<span class="tag flag">Flagship</span>{% endif %}
           <span class="status {% if p.status == 'Complete' %}done{% elsif p.status == 'Planned' %}planned{% else %}wip{% endif %}">{{ p.status }}</span>
         </div>
         <h2>{{ p.title }}</h2>
