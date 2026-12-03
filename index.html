@@ -1,0 +1,96 @@
+---
+layout: site
+title: ""
+permalink: /
+description: "Civil engineer moving into computational mechanics: finite elements, numerical methods and uncertainty quantification, built from scratch in Python."
+---
+
+<section class="hero">
+  <div class="mesh" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <img class="portrait" src="/images/profile.png" alt="Portrait of Prateeksha Sharma" width="200" height="200">
+    <div class="hero-text">
+      <p class="eyebrow">Computational mechanics · Numerical methods · Uncertainty quantification</p>
+      <h1>Prateeksha Sharma</h1>
+      <p class="lede">I am a civil engineer (B.Tech, Institute of Engineering and Technology, Lucknow) preparing for graduate study in computational mechanics. I build finite element and uncertainty-quantification codes from scratch, and I check every one against analytical solutions.</p>
+      <div class="actions">
+        <a class="btn primary" href="/projects/">See my projects</a>
+        <a class="btn" href="/cv/">CV</a>
+        <a class="btn ghost" href="https://github.com/{{ site.author.github }}">GitHub</a>
+        {% if site.author.linkedin %}<a class="btn ghost" href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2 class="section-title">Research interests</h2>
+    <div class="interests">
+      <div class="interest">
+        <h3>Finite element methods</h3>
+        <p>Writing element routines, assembly and solvers myself, so I understand every line.</p>
+      </div>
+      <div class="interest">
+        <h3>Computational solid mechanics</h3>
+        <p>Linear elasticity, stress concentration, structural dynamics and wave propagation.</p>
+      </div>
+      <div class="interest">
+        <h3>Uncertainty quantification</h3>
+        <p>How uncertain loads and material properties change what a structure actually does.</p>
+      </div>
+      <div class="interest">
+        <h3>Scientific machine learning</h3>
+        <p>Where data-driven models can support, rather than replace, physics-based simulation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title">What I'm building</h2>
+      <a class="more" href="/projects/">All projects →</a>
+    </div>
+    <div class="cards">
+      {% for p in site.data.projects %}{% if p.featured %}
+      <article class="card">
+        <div class="card-body">
+          <div class="card-meta">
+            {% if p.flagship %}<span class="tag flag">Flagship</span>{% endif %}
+            <span class="status {% if p.status == 'Complete' %}done{% elsif p.status == 'Planned' %}planned{% else %}wip{% endif %}">{{ p.status }}</span>
+          </div>
+          <h3>{{ p.title }}</h3>
+          <p>{{ p.question }}</p>
+          <a class="more" href="/projects/">Method and verification →</a>
+        </div>
+      </article>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap two-col">
+    <div>
+      <h2 class="section-title">How I work</h2>
+      <p>Every project starts with a question and ends with an honest answer. I don't count a result until it has been:</p>
+      <ol class="steps">
+        <li><strong>Verified</strong> against an analytical or reference solution</li>
+        <li><strong>Tested for convergence</strong>, with error plotted against mesh size or sample count</li>
+        <li><strong>Interpreted</strong>, including where the model stops being valid</li>
+      </ol>
+    </div>
+    <div>
+      <h2 class="section-title">Background</h2>
+      <ul class="timeline">
+        <li><span class="when">2025 – now</span><span class="what">Family structural and construction business</span></li>
+        <li><span class="when">2024</span><span class="what">Intern, American Institute of Steel Construction, Chicago</span></li>
+        <li><span class="when">2017 – 2019</span><span class="what">Assistant Design Engineer, Span Structures</span></li>
+        <li><span class="when">2017</span><span class="what">B.Tech Civil Engineering, IET Lucknow</span></li>
+      </ul>
+      <a class="more" href="/cv/">Full CV →</a>
+    </div>
+  </div>
+</section>

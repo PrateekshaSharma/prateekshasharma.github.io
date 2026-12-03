@@ -1,0 +1,41 @@
+---
+layout: site
+title: "Projects"
+permalink: /projects/
+description: "Finite element, uncertainty quantification and numerical methods projects by Prateeksha Sharma, each verified against analytical solutions."
+---
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Projects</h1>
+    <p class="lede">Each project answers one question. Every code is written from scratch, checked against an analytical or reference solution, and tested for convergence before I trust a result.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap project-list">
+    {% for p in site.data.projects %}
+    <article class="project{% if p.flagship %} flagship{% endif %}">
+      <div class="project-main">
+        <div class="card-meta">
+          {% if p.flagship %}<span class="tag flag">Flagship</span>{% endif %}
+          <span class="status {% if p.status == 'Complete' %}done{% elsif p.status == 'Planned' %}planned{% else %}wip{% endif %}">{{ p.status }}</span>
+        </div>
+        <h2>{{ p.title }}</h2>
+        <dl class="qa">
+          <dt>Question</dt><dd>{{ p.question }}</dd>
+          <dt>Method</dt><dd>{{ p.method }}</dd>
+          <dt>Verification</dt><dd>{{ p.verification }}</dd>
+        </dl>
+        <div class="tools">{% for t in p.tools %}<span class="tool">{{ t }}</span>{% endfor %}</div>
+        {% if p.repo != "" %}<a class="btn small" href="{{ p.repo }}">Code on GitHub</a>{% endif %}
+      </div>
+      {% if p.image != "" %}
+      <figure class="project-fig">
+        <img src="{{ p.image }}" alt="Figure from {{ p.title }}">
+      </figure>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>

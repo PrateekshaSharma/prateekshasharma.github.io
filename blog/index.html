@@ -1,0 +1,26 @@
+---
+layout: site
+title: "Writing"
+permalink: /blog/
+description: "Technical write-ups by Prateeksha Sharma on finite elements, numerical methods and uncertainty quantification."
+---
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Writing</h1>
+    <p class="lede">Technical write-ups of my projects: the question, the theory, the method, how I verified it, and its limitations.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap post-list">
+    {% for post in site.posts %}
+    <a class="post-row" href="{{ post.url }}">
+      <span class="post-date">{{ post.date | date: "%d %b %Y" }}</span>
+      <span class="post-title">{{ post.title }}</span>
+      {% if post.summary %}<span class="post-sum">{{ post.summary }}</span>{% endif %}
+    </a>
+    {% endfor %}
+    {% if site.posts.size == 0 %}<p class="empty">The first write-ups are on their way.</p>{% endif %}
+  </div>
+</section>
