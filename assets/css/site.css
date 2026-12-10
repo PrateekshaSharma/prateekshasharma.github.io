@@ -233,3 +233,5 @@ p { margin: 0 0 1em; }
   .post-sum { grid-column: 1; }
   .project { padding: 22px; }
 }
+.cv-bullets { margin: .4em 0 0; padding-left: 1.2em; color: var(--ink-2); }
+.cv-bullets li { margin: .2em 0; }
