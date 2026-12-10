@@ -66,7 +66,7 @@ p { margin: 0 0 1em; }
   backdrop-filter: saturate(150%) blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 62px; }
+.topbar-inner { display: flex; align-items: center; justify-content: flex-end; height: 62px; }
 .brand { font-family: var(--serif); font-weight: 600; font-size: 1.15rem; color: var(--ink); }
 .brand:hover { color: var(--ink); text-decoration: none; }
 .nav { display: flex; gap: 4px; }
